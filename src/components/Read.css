@@ -1,0 +1,13 @@
+.btn {
+  background-color: rgb(96, 146, 96);
+  color: rgb(255, 254, 254);
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.close-btn:hover {
+  background-color: #1e40af;
+}

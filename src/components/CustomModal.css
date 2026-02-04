@@ -1,0 +1,32 @@
+.modal-bg {
+  position: fixed;
+  background-color: black;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9;
+  opacity: 0.83;
+}
+
+.modal-container {
+  background-color: white;
+  box-shadow: 0px 0px 0px #888;
+  padding: 10px;
+  border-radius: 10px;
+  height: 250px;
+  width: 300px;
+}
+.close-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+

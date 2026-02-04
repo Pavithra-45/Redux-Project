@@ -1,10 +1,12 @@
 import React, { useState } from 'react'
 import { useDispatch } from 'react-redux';
 import { createUser } from '../app/features/userDetailSlice';
+import { useNavigate } from 'react-router-dom';
 
 function CreateForm() {
     const [users, setUsers] = useState({});
-    const dispatch = useDispatch()
+    const dispatch = useDispatch();
+    const navigate = useNavigate()
 
     const getUserData = (e)=>{
         setUsers({...users, [e.target.name]: e.target.value});
@@ -12,12 +14,14 @@ function CreateForm() {
 
     const handleSubmit = (e)=>{
         e.preventDefault();
-        dispatch(createUser(users))
         console.log("users...", users);
+        dispatch(createUser(users));
+        navigate("/read");
     }
 
   return (
     <div>
+        <h1 className='heading mt-3'>Fill the form</h1>
         <div className="container d-flex justify-content-center">
   <form className="w-50 mt-5" onSubmit={handleSubmit}>
     
